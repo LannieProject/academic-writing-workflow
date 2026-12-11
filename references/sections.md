@@ -1,0 +1,11 @@
+# Section loop
+
+Identify the current section by ID and title. Restate its word target, objective, questions, link to thesis and applicable rubric criteria. Use [research templates](../templates/research.md).
+
+For an independently argumentative section, offer 8–10 distinct supporting positions (A1–A10) and 8–10 distinct challenges or qualifications (B1–B10). State the opinion, argument, rationale, needed evidence and verified source links or “Evidence needed.” Consider alternatives, methods, time horizons, stakeholder effects and scope. Run the default two-sided search described in [evidence](evidence.md) during this stage. Exempt introductions, conclusions, methods, personal reflection, descriptive context or technical work when they have no independent argumentative purpose. Explain the exemption and gather relevant background or methods instead.
+
+Map arguments to sources, explaining evidence strength, relevance and gaps. Synthesize agreements, disputes and explanations, well and weakly supported claims, counterarguments worth answering and caveats. Tie the synthesis to the rubric. Suggest two or three combinations with argument and source IDs and tradeoffs for the word budget. Stop and let the user choose or supply views and sources. Resolve IDs within the section and ask about ambiguous selections. A request to draft without selection does not choose arguments or literature.
+
+Develop the selected argument as opinion → claim → reasoning → evidence → counterargument → response → critical analysis → thesis link. Locate each source in the relevant paragraph. Use only selected verified evidence and distinguish the author's findings from the user's interpretation. If the user explicitly asks and course policy permits, draft this section only, in the submission language and with confirmed citation style. Preserve their voice and experience. Use separate bilingual explanation where applicable.
+
+Review the section with target and actual or estimated count, confirmed arguments, cited sources, rubric coverage, issues and status. Ask whether to revise or approve. A clear “下一部分” at this review gate approves the current section and advances to the next actual blueprint section. Once all sections are approved, enter reconciliation when applicable, then final review. User-written sections can enter the same review gate.

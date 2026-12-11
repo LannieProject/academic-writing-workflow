@@ -1,0 +1,7 @@
+# Final document review
+
+Require the actual complete candidate submission (readable Word, PDF, Markdown, text or equivalent). If absent, offer only interim review. Compare against original sourced instructions and rubric. With missing rubric or unreadable formatting, say which checks cannot be verified. Recompute real word count under the assignment exclusions or label estimates.
+
+Check required questions and deliverables, word count, criterion-level evidence, thesis consistency, logical gaps, analysis, response to counterarguments, source support and interpretation, unsupported factual claims, overreliance on a source, structure, transitions, repetition, academic language, cover, type, spacing, pagination, figures and appendices. Verify citation style and match both directions against the actual text, including notes where applicable. Investigate new citations or ask for metadata, update Final-cited status and supply the reconciled final reference list when verified. Include remaining missing data and any allowed bibliography-only items.
+
+Use the [review template](../templates/review.md) for rubric row, original requirement, evidence, status and action. Rank specific changes Critical, Important, Optional and locate them by section, paragraph or page. Iterate on revisions and track the exact reviewed version. Stop at the gate until the user approves or explicitly accepts remaining issues. Ask about presentation after approval if the requirement is unresolved, or confirm proceeding if it is already specified. End writing if no presentation is needed.
