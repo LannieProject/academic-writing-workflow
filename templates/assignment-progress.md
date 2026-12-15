@@ -22,7 +22,7 @@ Options considered, selected topic and scope, question, confirmed thesis, theore
 
 ## Sections and technical subproblems
 
-| Stable ID | Title | Target | Status | Argument and source aliases/choices | Draft or artifact reference | Pending changes |
+| Stable ID | Title | Target | Status | Argument and source aliases/choices | Paragraph and sentence plan or user-text pointer | Pending changes |
 |---|---|---|---|---|---|---|
 
 Include proposed supporting and opposing arguments, source mappings, user-approved content or explicit file pointers. Preserve aliases across revisions.
@@ -43,3 +43,7 @@ Required or optional, individual/group, presenter count, total and personal time
 
 | Stage or item | Version | User decision | Dependencies or reason reopened |
 |---|---|---|---|
+
+Record each sentence’s candidate IDs and citation need, confirmed versus uncertain use, and the user’s optional review choice. Store slide and script versions, approvals and any downstream invalidation.
+
+Record the active section, paragraph and sentence, delivered versus pending blueprint blocks, candidate and selected IDs, user writing status and review choice. Record verification per claim–source link with status, claim, location, access, notes and revision. For presentation store approved slide/script versions, speech level, inherited Q&A level or explicit override, and duration.

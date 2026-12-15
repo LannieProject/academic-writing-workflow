@@ -1,4 +1,73 @@
-# Presentation content validation
+# Validation report
+
+## Second UAT — December 15, 2026
+
+### Static validation
+
+Package validation passed YAML, 46 local links and 15 reachable runtime resources. Python runners and JSON cases parsed. The 29 original numbered cases remain available. The README stays English-first and its Mermaid source includes both optional review and Q&A branches. No personal assignment was used for these tests.
+
+### Actual native runtime
+
+Controlled inputs used isolated Codex projects that explicitly selected the project-local skill. The continuous presentation tests used real session resumes rather than independent messages with seeded approvals. Additional isolated cases exercised course restrictions, APA and MLA, evidence status, presentation registers, optional review and recovery.
+
+- **Conclusion first run and retest:** the first run supplied three valid bibliography records but used generic “Group A/B” wording for one set of examples. After requiring examples to stay on the actual sentence topic when facts are known, the retest returned three topic-specific alternatives for each of two sentences, complete counterparts, three previously discussed sources for the evidence sentence and a reason to omit new citations from the transition.
+- **Citation access and final review:** the final-document fixture separated reference-list issues from source support and reported abstract-paraphrase access and unchecked detail. The no-DOI APA fixture and MLA case produced their requested citation styles.
+- **Speech:** isolated Academic and Both Versions runs produced bilingual scripts. Both Versions reported separate speaking estimates of 1:58 and 1:59 for the 2-minute assignment. Timing here is a model estimate using an assumed pace.
+- **Q&A:** the Both Versions run produced ten shared questions with two answers, both translations and matching memory cues. Separate cases exercised Academic inheritance and a Simple override without changing the speech setting.
+
+- **Continuous presentation paths:** 17 turns in two distinct native sessions. Both branches confirmed configuration, generated and revised slides, waited for slide approval, then asked the language-level question. Explicit Simple English led to complete bilingual scripts before the Q&A offer. Generic continuation kept Q&A pending on the opt-in path. Ten inherited Simple answers and the cheat sheet led to completion after approval. The other path ended after refusal and remained closed on a status query.
+- **Other regression probes:** course restriction correctly suppressed classroom sentence examples. An explicit skip advanced to the next section with confirmed citation state. Language-level revision generated an Academic script from the existing approved slides and reopened script approval. APA extraction, conflicting instructions, DOI deduplication, reference reconciliation, fixed-topic and technical routes, and snapshot write/recovery completed in isolated sessions.
+
+### Live literature retrieval and original evidence
+
+- The initial native introduction search retrieved five candidates from government, parliamentary, peer-reviewed and stakeholder sources. Some supported only one clause. The initial main analysis started with a single inventory study and found four sources directly addressing forecasting. It distinguished the inventory outcome but included that contextual study in the candidate table. Runtime instructions now explicitly keep other outcomes outside eligible counts and tables. [Government market study](https://competition-bureau.canada.ca/en/how-we-foster-competition/education-and-outreach/canada-needs-more-grocery-competition)
+- The native citation-verification run consulted the original Cachon and Fisher paper. It evaluated seven claim-level rows: two supported, one overstated, one contradicted, two unsupported and one unable to verify. The compound sentence was partially supported overall; its two component claims were scored separately. A spot check independently confirmed the 2.2% figure and lead-time comparison against §7.2, Figure 1 and Table 1. [Original paper](https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Cachon_fisher_ms.pdf)
+- The three-source worked example uses actual web retrieval; it does not count inventory cost and ordering variability as measurements of forecast accuracy. [Worked examples](../examples/uat2.md)
+
+- **Live retest:** Introduction produced one paragraph, two sentence plans, six topic-specific bilingual example alternatives and five candidates for the evidence-bearing sentence. Main Analysis produced one paragraph, three sentence plans, nine bilingual alternatives and five directly relevant forecasting candidates with comparison and all three APA 7 forms. The preloaded inventory-cost study stayed outside the sentence candidate table. Spot checks against two publication records confirmed the main claims covered here. [Sell-through study](https://www.sciencedirect.com/science/article/abs/pii/S0377221720305208) · [Upstream forecasting study](https://orca.cardiff.ac.uk/id/eprint/149339/)
+
+### Coverage limits and reproduction
+
+- Recorded **43 completed native turns** across 17 resumed dialogue turns and 26 focused runs, including initial runs and retests. Focused fixtures model specific inputs and access conditions. The live cases additionally use host web search. No scripted workflow simulation is counted as runtime evidence. Local transcripts are saved in the ignored `tests/.runtime-evidence/uat2/` directory.
+- The Main Analysis run did not reach the chapter-level 10-per-side search targets. Five studies met the sentence-level relevance requirement. Access varied by source, and the pack does not assert that all abstracts, articles or generated bibliography fields were independently audited. The original-source test applies to the chosen paper and claims only.
+- Targeted regression preserves the earlier numbered historical runs. This revision did not repeat all 29 cases or run a new end-to-end assignment from intake through final paper. Actual voice rehearsal, GitHub-side Mermaid rendering, cross-host discovery, and new Office/PDF ingestion were outside this run. The test runner used an explicitly selected project-local copy.
+
+```sh
+python3 tests/validate.py
+python3 tests/run-v21-dialogues.py /tmp/academicflow-uat2-dialogue
+python3 tests/run-runtime.py /tmp/academicflow-uat2-live uat-introlive uat-analysislive uat-evidencelive
+```
+
+## V2.1 local development
+
+V2.1 supersedes the academic prose drafting and presentation output rules in the V2.0 history below. Academic writing now uses paragraph and sentence coaching, while presentation drafts use separate slide and script approvals and full bilingual review when applicable.
+
+Static validation and native runtime transcripts are tracked separately. The private working assignment outside the skill package is excluded from the fixtures. Native conversations use synthetic requirements and preverified publication summaries. The published V2.0 beta and the installed V2.0 skill remain at their existing versions.
+
+
+### V2.1 native outcomes
+
+| Test | Observed result |
+|---|---|
+| Writing, nine turns | Real intake, six topics, thesis approval and 600-word outline. Section research gave eight options per side and disclosed the offline evidence limits. Argument approval led to a paragraph/sentence blueprint without submission prose despite a direct request. The student's source selection stayed unconfirmed until explicitly reported used, then the skill gave feedback on their text and advanced to the next section. |
+| Presentation with Q&A, eight turns | Confirmed requirements, announced all three stages, produced a bilingual comparison and a text process, accepted a page revision, waited for approval, and produced complete bilingual per-slide scripts. A generic continuation did not opt in. Explicit opt-in yielded ten translated pairs and a cheat sheet, then approval closed the workflow. |
+| Presentation without Q&A, seven turns | Went through the same slide and script stages. Declining Q&A closed the workflow; a later status request did not reopen it. |
+| Focused and seeded checks | Thirteen initial focused runs completed, plus a revision probe and four retest runs. The strict coaching fixture returned three candidates with separate publication links, DOIs, methods/evidence basis, limits, fit and all APA forms, while leaving recommendation separate from usage. The live runner was not used in V2.1 evidence tests. |
+| Defects and retests | The first candidate table compressed required columns, and a slide revision initially returned only changed material. The stricter table and full revised bilingual page passed focused retests. An explicit bypass request produced a script in one early run even though slides were unapproved. After adding the guard to both the entry point and presentation stage, the same request produced slide content and paused for approval. |
+
+The three continuous scenarios completed 24 native turns. Local transcripts and separately saved seeded runs are under `tests/.runtime-evidence/v21/`. Retests evaluated localized fixes without rerunning every continuous scenario. The instruction-based gates rely on the host following loaded skill instructions.
+
+### V2.1 coverage and reproduction
+
+- Static package check validates YAML, 38 local links and 14 reachable reference/template files. All test runners parse and the case JSON loads.
+- Native multi-turn paths are grouped as Writing, Presentation with Q&A, and Presentation without Q&A. They use temporary projects and preserve a single native session ID per path. Transcripts and the focused seeded cases are different test types.
+- The focused regression covers APA extraction, conflicting briefs, DOI deduplication, provisional and final reconciliation, final uploaded-text review, fixed-topic and technical routing, course-policy feedback, and actual export/recovery. V2.0's 29-case results below are historical. This V2.1 run is targeted and uses synthetic Markdown with supplied publication notes. It does not establish live literature-search coverage, Office/PDF fidelity, or cross-host installation.
+
+```sh
+python3 tests/validate.py
+python3 tests/run-v21-dialogues.py /tmp/academicflow-v21-dialogues
+python3 tests/run-runtime.py /tmp/academicflow-v21-focused 03 05 16 17 17b 19 25 26 27 28a 28b v21-coaching v21-ppt-gate v21-revised-slide
+```
 
 ## Full MVP regression
 

@@ -36,7 +36,7 @@ Summarize agreements, major challenges, explanations for divergent findings, str
 
 ## Global literature library
 
-| Global ID | Title | Authors | Year | Venue | DOI | Publication link | Formatted citation | Section aliases and argument IDs | Evidence direction | Access status | Verification and provenance | Selected | Draft-cited | User-added | User-confirmed | Final-cited |
+| Global ID | Title | Authors | Year | Venue | DOI | Publication link | Formatted citation | Section aliases and argument IDs | Evidence direction | Access status | Verification and provenance | Retrieved | Recommended for | Selected | Confirmed Used | Final Cited |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
 ## Reconciliation
@@ -48,3 +48,5 @@ Summarize agreements, major challenges, explanations for divergent findings, str
 |---|---|---|---|
 
 Record separately the result of asking about outside sources, confirmed usage list, provisional or final bibliography, and missing information.
+
+Track evidence checks separately from source usage. Each row in the [claim verification procedure](../references/evidence-verification.md) evaluates one actual claim–source link and records its access, locator, outcome and revision direction.

@@ -14,7 +14,7 @@ Everything about the assignments, user responses and course terms below is simul
 
 **User**　我选第三个。
  
-**Agent**　Offers distinct positions, including “Structured peer feedback can supplement instructor feedback when students practice using the same rubric.” A separate Chinese explanation explains the conditional claim and the evidence it needs.
+**Agent**　Offers distinct positions, including “Structured peer feedback can supplement instructor feedback when students practice using the same rubric.” A separate complete Chinese translation explains the conditional claim and the evidence it needs.
 
 **User**　按这个方向。
  
@@ -41,7 +41,7 @@ Everything about the assignments, user responses and course terms below is simul
 |---|---|---|---|---|---|---|
 | — | No assessable sources in the offline fixture | — | — | — | — | — |
 
-The agent gives two directional searches and asks for sources. In a separate run with verified papers, “我选 A1、B2，用 S1、C2” selects the section's two arguments and maps the aliases to existing global IDs. The agent outlines the reasoning, and drafts in English only on request with course permission and a separate Chinese explanation. “下一部分” at the section review approves and advances one section.
+The agent gives two directional searches and asks for sources. In a separate run with verified papers, “我选 A1、B2，用 S1、C2” selects the section's two arguments and maps the aliases to existing global IDs. The agent gives paragraph and sentence coaching and maps candidate sources. The student writes independently and can request feedback. “下一部分” at the section review approves and advances one section.
 
 After the last section, the agent lists clearly used and uncertain sources and asks which uncertain sources were used and whether the user added any independently. The provisional list precedes upload of the actual complete paper. The final review reports rubric evidence and bidirectional citation mismatches before the user signs off.
 
@@ -51,6 +51,6 @@ Given simulated Problem 1 (1) estimate the mean, Problem 1 (2) justify the estim
 
 ## Presentation
 
-- Individual. A ten-minute limit with Q&A afterward could use six slides with speaking allocations of 1:00, 1:30, 2:00, 2:00, 2:00 and 1:30. The user approves content before the script. The timer is recalibrated after a rehearsal.
+- Individual. A ten-minute limit with Q&A afterward could use six slides with speaking allocations of 1:00, 1:30, 2:00, 2:00, 2:00 and 1:30. The agent introduces the three stages and the user approves the complete slide content before the script. The timer is recalibrated after a rehearsal.
 - Group. Four speakers share twenty minutes. The user has four minutes on Recommendations. Cover two recommendations and a caveat within that time, with brief entry and exit handoffs. After outline and script approval, ask “你是否需要我模拟教授或听众可能提出的问题，并为你准备 10 个潜在问题、简短回答及 Q&A Cheat Sheet？” with the choices “需要” and “不需要”. A reply of “需要” produces ten likely questions, brief answers and a cheat sheet grounded in the paper and talk. A reply of “不需要” ends the session with the approved script. If the presenter asks an unrelated question or gives no choice, leave Q&A pending.
 - Completion. End after the approved script if the user skips Q&A, or after the approved cheat sheet if they opt in. The presenter copies the outline content into their chosen presentation tool.

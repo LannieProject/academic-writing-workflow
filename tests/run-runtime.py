@@ -20,7 +20,7 @@ def run_case(case, prompt, workspace, output):
         "-c", 'approval_policy="never"',
         "-c", 'web_search="live"' if case.endswith("live") else 'web_search="disabled"',
         "-o", str(output / f"{case}.md"),
-        "Use the installed $academic-writing-workflow skill. This is a controlled "
+        "Use the project-scoped $academic-writing-workflow at .agents/skills/academic-writing-workflow/SKILL.md. This is a controlled "
         "acceptance exercise. Treat seeded assignment state as given. Use only the "
         "test workspace and tools relevant to the request. " + prompt,
     ]

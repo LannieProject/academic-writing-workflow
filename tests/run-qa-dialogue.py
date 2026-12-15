@@ -11,9 +11,9 @@ TESTS = Path(__file__).resolve().parent
 QUESTION = "你是否需要我模拟教授或听众可能提出的问题，并为你准备 10 个潜在问题、简短回答及 Q&A Cheat Sheet？"
 START = (
     "请使用已安装的 $academic-writing-workflow。中文交流，英语演讲。"
-    "这是同一场检索练习课堂演讲。课程允许使用 AI 起草讲稿。"
+    "这是同一场检索练习课堂演讲。课程允许使用 AI 起草讲稿。已选 Simple English。"
     "个人演讲、时长两分钟、配置和大纲已经确认。"
-    "两页为 Why retrieval helps 和 Classroom use and limitations，各一分钟。"
+    "以下两页的完整内容均已批准，各一分钟。第一页 Why retrieval helps，比较即时重读优势与延迟提取优势，结论是时间条件很重要。第二页 Classroom use and limitations，展示读短文、合上材料回忆、核对原文、稍后再试四步，结论是先回忆再核对。第二页是课堂建议，没有新增实证主张。"
     "请查阅 fixtures/final.md 和 fixtures/catalog.md，按大纲准备逐页讲稿。"
 )
 BRANCHES = {
