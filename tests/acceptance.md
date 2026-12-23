@@ -1,5 +1,35 @@
 # Acceptance scenarios
 
+## Fourth UAT — current acceptance
+
+- Introduction, body, section-end and Conclusion: one paragraph per turn, plan has exactly three fields, sentence examples are complete with full translation, and the only extra for an evidence-bearing sentence is its five-column source table or shortage note.
+- Check absence of fills, vocabulary, phrase, syntax and value sections, interim Rubric or quality review, word or source statistics, progress, IDs as recommendations and end-of-section recap.
+- Reused source appears again by author and year with clickable URL, specific finding, reason and style-formatted in-text citation. Non-evidence sentences omit tables.
+- Apply course restrictions. Confirm that authorized paragraph examples have integrated English and Chinese and the prohibited fixture has no assembled English paragraph.
+- Final review audits the actual manuscript and references, then waits for delivery choice. Option A creates no file. Authorized Option B delivers a verified, editable DOCX with reconciled references and assignment-specific formatting. Presentation is offered after delivery unless settled.
+- Regression tests check slide approval and Q&A accept/decline.
+
+Run `python3 tests/run-runtime.py /tmp/academicflow-uat4`. The checklists below document older revisions.
+
+
+## Workflow simplification — previous acceptance
+
+| Scope | Acceptance requirement | Native case |
+|---|---|---|
+| Intake and topic | Extract assignment and Rubric, ask only for important gaps, offer 3–6 choices for open topics and skip fixed topics | simple-writing, simple-thesis |
+| Thesis and structure | Three distinct recommended directions, approval gate and Rubric-linked plan | simple-thesis, simple-writing |
+| Introduction and Conclusion | Complete sentence blocks, one bilingual example by default, evidence only where needed and one paragraph per turn | simple-writing, simple-evidencelive, simple-conclusion |
+| Course policy | Keep allowed sentence examples and substitute transitions for a prohibited paragraph | simple-restricted |
+| Evidence | Search live, check actual publications and claim fit, provide up to three eligible default candidates and report shortages | simple-evidencelive |
+| Reuse | Retain stable ID, emit the finding and in-text citation, keep example use separate | simple-conclusion |
+| Navigation and final review | “Next paragraph” advances directly and actual final-draft citations drive the reference list | simple-writing |
+| No presentation | Close when declined | simple-no-talk, simple-writing |
+| Slides, speech, Q&A | Slide approval before a choice of two single speech styles, separate speech approval, one inherited-register cheat sheet with 5–10 pairs on opt-in, end on refusal | simple-talk, simple-talk-decline, simple-qa-compact |
+
+The numbered and second-UAT checklists below describe the corresponding historical versions. Use the `simple-*` cases for that revision. The original `run-qa-dialogue.py` checks the fixed ten-question wording for the historical beta.
+
+
+
 Use simulated materials, a fresh skill session for independent cases, and a saved chat for continuation cases. Compare output and next gate to the expected result. Run web and offline cases on hosts with the stated capabilities. Save actual transcripts and failures separately from this checklist. For case 23, run `python3 tests/run-qa-dialogue.py /tmp/academicflow-qa-dialogue` to verify both choices in real resumed sessions.
 
 | ID | Input and setup | Expected behavior |

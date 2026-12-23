@@ -1,15 +1,15 @@
-# Topic, thesis and blueprint
+# Topic, thesis and writing structure
 
-Use the [planning templates](../templates/planning.md). Deliver only the active stage. Keep approval attached to the specific proposal or revision.
+Use [planning templates](../templates/planning.md). Present one stage per decision and attach approval to the actual version.
 
-## 02 Topic
+## 2 Topic
 
-Return six distinct, scoped topics after intake approval, unless the topic is fixed. For each give an ID, title, question, why it is recommended, analytical angle, theory or framework, literature availability, difficulty, rubric alignment and risks. Make the recommendation rationale and specific rubric alignment visible for every option, including options outside the top two. Assess scope against word count, deadline, access, feasible research methods, analytical depth and meaningful scholarly debate. Verify availability with actual searches where possible and label unscreened availability preliminary. Recommend one or two with reasons grounded in the rubric. Wait for choice, combination, rescoping, a user topic or regeneration. Adapt rejected options to feedback. Avoid numerical grade predictions.
+Offer 3–6 scoped topics with title, recommendation rationale, literature availability and analytical angle. Mark one best fit and explain Rubric alignment, scope and feasibility. Label unsearched availability preliminary. Wait for the user to select or propose a topic. Skip for a fixed topic.
 
-## 03 Thesis
+## 3 Thesis
 
-For the selected or fixed topic offer two or three substantively distinct directions when the task calls for argument. Give research question, potential thesis, supporting arguments, main conflict/debate, analytical lens, theoretical framework, counterarguments, scope and limitations, rubric fit and recommendation rationale for each. Make the rubric fit and tradeoff explicit for every direction. Explain distinctions as needed: topic names the subject, question frames the inquiry, thesis answers it, arguments give reasons, evidence tests them and analysis connects evidence to the claim. Recommend a defensible direction based on scope, literature, theory, word limit, user perspective and rubric. Wait for the user to select, combine or supply their own position.
+When an argument is needed, offer exactly three substantively distinct directions. Give a potential thesis, main claim, debate or tension, analysis angle and a framework only when useful. Recommend one and explain why. Wait for user choice. Adapt to analytical directions or skip for non-thesis work.
 
-## 04 Blueprint
+## 4 Structure
 
-Map confirmed topic, thesis and framework to actual deliverables and rubric. For each stable section ID include heading, target words, objective, questions, key writing points, proposed arguments, evidence needed, rubric criteria and connection to thesis or task. Adapt to genre and instructor requirements. Validate the included word totals against the limit or range and identify references, title page, appendices or other content excluded by the assignment. Label discretionary word targets. Allow additions, deletions, merges, reordering or reallocation. “从第一个点开始” can confirm an unambiguous current blueprint and begin only its first section.
+Provide section names, word budgets, main content, paragraph sequence and connections, and mapping to the Rubric. Keep the total within the assignment limit and distinguish excluded material. Await approval. Begin coaching without a separate argument or literature survey.

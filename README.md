@@ -1,6 +1,6 @@
 # AcademicFlow AI V2.1
 
-[English](#english) · [简体中文](#简体中文)
+[English](#english) · [简体中文](#简体中文) · [Changelog](CHANGELOG.md)
 
 ## English
 
@@ -12,12 +12,15 @@ AcademicFlow AI is an installable Agent Skill that helps students turn assignmen
 
 ```mermaid
 flowchart TD
-    A[Assignment Analysis & Research] --> B[Guided Independent Writing]
-    B --> C{Need Review?}
+    A[Assignment Analysis & Planning] --> B[Paragraph Guidance & On-demand Research]
+    B --> C{Need an Evidence Check?}
     C -->|Yes| D[Evidence & Citation Check]
     C -->|No| E[Final Assignment Review]
     D --> E
-    E --> F{Need Presentation?}
+    E --> K{Word delivery?}
+    K -->|Yes| L[Revised Word document]
+    K -->|No| F{Need Presentation?}
+    L --> F
     F -->|Yes| G[PPT Content & Speech]
     F -->|No| J([Completed])
     G --> H{Need Q&A?}
@@ -39,41 +42,37 @@ AcademicFlow AI keeps students in control of their academic work. The AI provide
 
 ### Core Features
 
-- Rubric-driven planning and natural-language approval gates.
-- Multilingual assistance with complete separate translations for reviewable formal content.
-- Balanced, verified literature research and paragraph and sentence coaching with at least three verified candidates per evidence-bearing sentence by default, aiming for five. Includes three separate bilingual language examples per sentence when course policy allows.
-- Citation formatting in the specified style, claim-to-source evidence verification, reference reconciliation and final document review.
-- Individual and group presentation configuration, copy-ready slide content, approved-slide scripts in Simple English, Academic English or both and optional Q&A preparation.
-- Progress export and recovery, technical assignment routing and standalone modules.
+- Rubric-led analysis, 3–6 topics where applicable, three thesis directions and a user-approved structure.
+- One paragraph at a time, with complete sentence guidance, a single bilingual example per sentence and an integrated reference paragraph where course rules allow.
+- On-demand research with a five-column source table under every evidence-bearing sentence, assignment-specific citations and optional claim-to-source checks.
+- Final-draft review, reference reconciliation from actual citations and optional editable Word delivery for the confirmed manuscript where course policy allows.
+- Optional presentation with approved slide content, one bilingual speech register and a single Q&A sheet on opt-in.
+- Progress export and recovery plus fixed-topic and technical routing.
 
 ### Installation
 
-The package follows the [Agent Skills specification](https://agentskills.io/specification). The documented local target is [Codex desktop, CLI and IDE](https://learn.chatgpt.com/docs/build-skills). See [the validation report](tests/validation-report.md) for actual coverage. Other hosts require their own installation and runtime checks.
+The package follows the [Agent Skills specification](https://agentskills.io/specification). The documented local target is [Codex desktop, CLI and IDE](https://learn.chatgpt.com/docs/build-skills). See [the release regression report](tests/pre-release-regression.md) for actual coverage. Other hosts require their own installation and runtime checks.
 
-1. Clone the [V2.1 beta](https://github.com/LannieProject/academic-writing-workflow/releases/tag/v2.1.0-beta.1) with `git clone --branch v2.1.0-beta.1 https://github.com/LannieProject/academic-writing-workflow.git` in a staging folder. The [V2.0 beta](https://github.com/LannieProject/academic-writing-workflow/releases/tag/v2.0.0-beta.1) is still available.
+1. Clone [v2.1.0](https://github.com/LannieProject/academic-writing-workflow/releases/tag/v2.1.0) with `git clone --branch v2.1.0 https://github.com/LannieProject/academic-writing-workflow.git` in a staging folder. Previous releases are available on the [releases page](https://github.com/LannieProject/academic-writing-workflow/releases).
 2. Copy `SKILL.md`, `references/` and `templates/` together into `~/.agents/skills/academic-writing-workflow/` for personal use or `.agents/skills/academic-writing-workflow/` at the root of the intended Codex project.
 3. Check the picker for `academic-writing-workflow` or type `$academic-writing-workflow` in a new chat. If absent, check for an extra nesting layer and restart Codex. The expected path ends in `skills/academic-writing-workflow/SKILL.md`.
-4. To update, back up your edits and replace the old installed folder with a fresh copy of the complete package. Copying the new files over the old folder can leave obsolete modules installed. To uninstall, remove that copy or disable the skill in Codex. Keep assignment files and snapshots outside the installed folder.
+4. To update a personal installation, back up your edits and replace the old installed folder with a fresh copy of the complete package. Copying the new files over the old folder can leave obsolete modules installed. To uninstall, remove that copy or disable the skill in Codex. Keep assignment files and snapshots outside the installed folder.
 
 **One-prompt installation**
 
-> For an authorized local V2.1 trial, install AcademicFlow AI from the V2.1 folder I supply into a disposable Codex project. Check this host’s official Agent Skills installation instructions. In Codex, install SKILL.md, references/ and templates/ together under ~/.agents/skills/academic-writing-workflow/ or the target project’s .agents/skills/academic-writing-workflow/. Preserve the folder name and relative paths. Ask before replacing an existing installation or editing configuration. Verify skill discovery in a new session and show how to invoke it. If installation is blocked, report the blocker and give the host’s manual steps.
+> Download AcademicFlow AI from the v2.1.0 GitHub tag in LannieProject/academic-writing-workflow and install it into my chosen Codex project. Check this host’s official Agent Skills installation instructions. In Codex, install SKILL.md, references/ and templates/ together under ~/.agents/skills/academic-writing-workflow/ or the target project’s .agents/skills/academic-writing-workflow/. Preserve the folder name and relative paths. Ask before replacing an existing installation or editing configuration. Verify skill discovery in a new session and show how to invoke it. If installation is blocked, report the blocker and give the host’s manual steps.
 
 ### Usage Examples
 
-> Use $academic-writing-workflow to analyze these assignment instructions and rubric. Discuss in Chinese and use English for the assignment.
+> Use $academic-writing-workflow to analyze my brief and Rubric. Discuss in Chinese and use English for submission.
 
-Confirm the extracted rubric and citation style, pick one of six topics, choose a thesis direction and approve the blueprint. “Start with Part 1” opens that section. For argumentative sections expect 8–10 arguments in each direction, a search target of ten verified sources in each direction, evidence mapping and synthesis, and suggested combinations. Choose arguments, read and select suggested evidence, and write your own prose from the paragraph and sentence blueprint. Continue by section, reconcile citations, then upload the complete paper for review.
+After approving the structure, say “Start with the first Introduction paragraph.” Use “Next paragraph” to continue. Upload the final draft for Rubric review and reference reconciliation or ask “Does this paper support my sentence?” for a focused check.
 
-Other requests include “Format these citations in APA 7,” “Next subproblem,” “Export assignment-progress.md,” and “I have four minutes for Recommendations in our group presentation.” See [examples](examples/workflows.md), the [V2.1 worked examples](examples/v21.md) and [acceptance scenarios](tests/acceptance.md).
+See [workflow examples](examples/workflows.md) and [acceptance scenarios](tests/acceptance.md).
 
 ### Workflow Details
 
-Confirm languages and assignment interpretation → choose a topic and thesis → approve the blueprint → research, choose arguments, receive sentence-level coaching, write independently and optionally request feedback → reconcile references → review the final upload → if a presentation is needed, confirm its configuration, review copy-ready slides, approve them, then review and approve the fully translated script when bilingual, then either skip Q&A or approve the requested Q&A Cheat Sheet to finish. Fixed-topic and technical work follow adapted paths.
-
-[Worked examples for the second UAT](examples/uat2.md)
-
-After script approval, the skill asks whether you want ten practice questions, brief answers and a Q&A Cheat Sheet. It waits for your choice. If you decline, the presentation ends with the approved script.
+Confirm the assignment → choose a topic and thesis when applicable → approve the structure → plan and research one paragraph at a time → use course-permitted example material to write independently → upload the final draft → review, reconcile citations and choose findings only or revised Word delivery → choose whether to prepare a presentation. After slide approval pick Simple English or Academic English. After script approval decide whether to receive one cheat sheet with 5–10 questions.
 
 ### Limitations
 
@@ -89,12 +88,15 @@ AcademicFlow AI 是可安装的学术写作与课堂演讲 Agent Skill。它以�
 
 ```mermaid
 flowchart TD
-    A[作业分析与研究] --> B[在指导下独立写作]
-    B --> C{需要审核吗？}
+    A[作业分析与规划] --> B[逐段写作指导与按需检索]
+    B --> C{需要证据核验吗？}
     C -->|需要| D[证据与引用核验]
     C -->|不需要| E[最终作业审核]
     D --> E
-    E --> F{需要演讲准备吗？}
+    E --> K{需要 Word 交付吗？}
+    K -->|需要| L[修订版 Word 文档]
+    K -->|不需要| F{需要演讲准备吗？}
+    L --> F
     F -->|需要| G[PPT 内容与演讲稿]
     F -->|不需要| J([已完成])
     G --> H{需要问答准备吗？}
@@ -116,34 +118,37 @@ AcademicFlow AI 提供结构化写作指导、学术研究证据及个性化演�
 
 ### 功能
 
-- 拆解评分标准，推荐选题，确定论点和结构。
-- 支持中文讨论和英文提交，正式内容与完整译文分开。
-- 逐节核验正反文献，细化到段落和句子。需要证据的句子以 3–5 篇候选文献为目标（默认至少三篇，理想五篇）。课程允许时，每句附三种难度的独立英语例句和完整译文，由你自行完成正文。
-- 支持个人与小组演讲配置、可直接复制的逐页幻灯片内容，以及在页面获批后生成的逐页讲稿。可选的 Q&A 准备提供十个问题、简短回答和 Q&A Cheat Sheet。
-- 支持技术题逐问推进、仅调用单个模块，以及导出和恢复进度。
+- 根据作业与 Rubric 规划。开放题目时提供 3–6 个选题，需要 Thesis 时提供三个方向，写作结构由用户确认。
+- 每次指导一个段落，逐句提供一个英文例句和完整译文。课程允许时附综合参考段落。
+- 写作时按需检索，每个需要证据的句子下方展示五列候选文献表，沿用指定引用格式。
+- 从最终稿提取实际引用并对照 Rubric 审核。用户可以只获取审核意见，或在课程允许时选择修订稿 Word 交付。
+- 演讲可选。用户确认幻灯片内容并选择一种讲稿语体。问答仅在用户同意后以一份 Cheat Sheet 提供。
+- 支持进度导出与恢复、固定题目和技术作业。
 
 ### 安装
 
-本技能采用 [Agent Skills 规范](https://agentskills.io/specification)。本地安装路径依据 [Codex 官方文档](https://learn.chatgpt.com/docs/build-skills)。实际验证范围见 [验证报告](tests/validation-report.md)。
+本技能采用 [Agent Skills 规范](https://agentskills.io/specification)。本地安装路径依据 [Codex 官方文档](https://learn.chatgpt.com/docs/build-skills)。实际验证范围见 [正式发布回归报告](tests/pre-release-regression.md)。
 
-1. 在临时目录运行 `git clone --branch v2.1.0-beta.1 https://github.com/LannieProject/academic-writing-workflow.git`，获取 [V2.1 Beta](https://github.com/LannieProject/academic-writing-workflow/releases/tag/v2.1.0-beta.1)。[V2.0 Beta](https://github.com/LannieProject/academic-writing-workflow/releases/tag/v2.0.0-beta.1) 仍可使用。
+1. 在临时目录运行 `git clone --branch v2.1.0 https://github.com/LannieProject/academic-writing-workflow.git`，获取 [v2.1.0 正式版](https://github.com/LannieProject/academic-writing-workflow/releases/tag/v2.1.0)。历史版本可从[发布页面](https://github.com/LannieProject/academic-writing-workflow/releases)获取。
 2. 将 `SKILL.md`、`references/` 和 `templates/` 一起复制到 `~/.agents/skills/academic-writing-workflow/` 供个人使用，或复制到目标项目根目录的 `.agents/skills/academic-writing-workflow/`。
 3. 在新会话输入 `$academic-writing-workflow` 或从技能选择器选择。如果未显示，请确认目录没有重复嵌套，再重启 Codex。
-4. 更新时先备份自己修改过的文件，再用完整新版替换原安装目录。逐文件覆盖可能留下已移除的模块。卸载时移除该副本或禁用技能。作业文件及进度快照请单独保存。
+4. 更新用户级安装时先备份自己修改过的文件，再用完整新版替换原安装目录。逐文件覆盖可能留下已移除的模块。卸载时移除该副本或禁用技能。作业文件及进度快照请单独保存。
 
 **一键安装提示词**
 
-> 如获准试用，请从我提供的 V2.1 本地目录，在隔离的 Codex 项目安装 AcademicFlow AI。先核对当前平台的 Agent Skills 官方安装规则。若是 Codex，将 SKILL.md、references/ 和 templates/ 一起安装到 ~/.agents/skills/academic-writing-workflow/ 或目标项目的 .agents/skills/academic-writing-workflow/，保留目录名和相对路径。覆盖现有安装或修改配置前先征求同意。在新会话验证是否识别并说明启动方式。如受限，请报告具体障碍并给出平台官方手动安装步骤。
+> 请从 GitHub 仓库 LannieProject/academic-writing-workflow 的 v2.1.0 标签下载 AcademicFlow AI，并安装到我指定的 Codex 项目。先核对当前平台的 Agent Skills 官方安装规则。若是 Codex，将 SKILL.md、references/ 和 templates/ 一起安装到 ~/.agents/skills/academic-writing-workflow/ 或目标项目的 .agents/skills/academic-writing-workflow/，保留目录名和相对路径。覆盖现有安装或修改配置前先征求同意。在新会话验证是否识别并说明启动方式。如受限，请报告具体障碍并给出平台官方手动安装步骤。
 
 ### 使用示例
 
-> 请用 $academic-writing-workflow 分析这份作业要求和评分表。用中文交流，英文提交。
+> 请用 $academic-writing-workflow 分析作业要求和 Rubric。中文交流，英文提交。
 
-确认分析和引用格式后，选择六个选题中的一个，再确认论点与写作结构。说「从第一个点开始」，每个适用论证章节默认提供正反各 8–10 个论点，并以正反各十篇可靠文献为检索目标。选定论点后取得段落和逐句蓝图，选读候选文献，自行完成正文，再决定是否审核。也可直接说「帮我整理 APA」「下一问」「导出进度」或「我在小组演讲中负责四分钟的建议部分」。可参阅[流程示例](examples/workflows.md)、[V2.1 完整示例](examples/v21.md)与[第二轮验收示例](examples/uat2.md)。段落审核会逐条核对文献证据与实际主张。
+确认写作结构后，可以说「从引言第一段开始」或「下一段」。上传最终稿即可请求 Rubric 审核和引用核对，也可以随时问「这篇文献能支持我这句话吗？」
+
+参阅[流程示例](examples/workflows.md)与[验收场景](tests/acceptance.md)。
 
 ### 工作流程详情
 
-确认语言和作业要求 → 选择题目和论点 → 确认结构 → 逐节研究、确认论点、获取段落与逐句指导、选用证据并自行写作、按需审核 → 核对参考文献 → 上传最终全文 → 如需演讲，确认演讲配置并了解三阶段流程。先审核并确认逐页幻灯片内容，再选择简单英语、学术英语或两个版本，并审核逐页讲稿及完整译文。讲稿确认后，技能会主动询问是否准备 Q&A，并等待你选择「需要」或「不需要」。选择「需要」后才会生成十个问题、简短回答和 Q&A Cheat Sheet，确认后结束。选择「不需要」则直接结束。固定主题和技术作业采用适用流程。
+确认要求 → 按需选择题目和论点 → 确认结构 → 逐段指导与按需检索 → 用户自主写作 → 上传最终稿并审核引用 → 选择仅获取审核意见或交付 Word 修订稿 → 决定是否准备演讲。确认幻灯片后选一种演讲语体；确认讲稿后再决定是否准备一份含 5–10 个问题的问答速查表。
 
 ### 限制
 

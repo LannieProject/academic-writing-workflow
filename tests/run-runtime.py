@@ -11,8 +11,13 @@ TESTS = Path(__file__).resolve().parent
 SKILL = TESTS.parent
 
 
-def run_case(case, prompt, workspace, output):
-    writable = case == "28a"
+def run_case(case, prompt, workspace, output, user_installed=False):
+    skill_prompt = (
+        "Use $academic-writing-workflow from the installed user-level skill and load its relevant rules. "
+        if user_installed else
+        "Use the project-scoped $academic-writing-workflow at .agents/skills/academic-writing-workflow/SKILL.md. "
+    )
+    writable = case in {"28a", "uat4-word"}
     command = [
         "codex", "exec", "--ephemeral", "--json", "--ignore-user-config",
         "--skip-git-repo-check", "-C", str(workspace),
@@ -20,7 +25,7 @@ def run_case(case, prompt, workspace, output):
         "-c", 'approval_policy="never"',
         "-c", 'web_search="live"' if case.endswith("live") else 'web_search="disabled"',
         "-o", str(output / f"{case}.md"),
-        "Use the project-scoped $academic-writing-workflow at .agents/skills/academic-writing-workflow/SKILL.md. This is a controlled "
+        skill_prompt + "This is a controlled "
         "acceptance exercise. Treat seeded assignment state as given. Use only the "
         "test workspace and tools relevant to the request. " + prompt,
     ]
@@ -43,12 +48,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
     parser.add_argument("cases", nargs="*")
+    parser.add_argument("--user-installed", action="store_true", help="Use the user skill without creating a project copy.")
     parser.add_argument("--workers", type=int, default=5)
     options = parser.parse_args()
     if options.workers < 1:
         parser.error("--workers must be at least 1.")
     prompts = json.loads((TESTS / "runtime-cases.json").read_text())
-    selected = options.cases or list(prompts)
+    selected = options.cases or [case for case in prompts if case.startswith("uat4-")]
     unknown = sorted(set(selected) - prompts.keys())
     if unknown:
         parser.error(f"Unknown case IDs: {', '.join(unknown)}")
@@ -64,20 +70,27 @@ def main():
             if case == "28b":
                 return 0
             workspace = Path(directory) / case
-            installed = workspace / ".agents" / "skills" / SKILL.name
-            shutil.copytree(
-                SKILL, installed,
-                ignore=shutil.ignore_patterns("tests", ".git", "__pycache__"),
-            )
+            if not options.user_installed:
+                installed = workspace / ".agents" / "skills" / SKILL.name
+                shutil.copytree(
+                    SKILL, installed,
+                    ignore=shutil.ignore_patterns("tests", ".git", "__pycache__"),
+                )
             shutil.copytree(TESTS / "fixtures", workspace / "fixtures")
-            code = run_case(case, prompts[case], workspace, output)
+            code = run_case(case, prompts[case], workspace, output, options.user_installed)
+            if case == "uat4-word" and not code:
+                artifact = workspace / "revised.docx"
+                if not artifact.is_file():
+                    print("uat4-word: missing revised.docx", flush=True)
+                    return 1
+                shutil.copy2(artifact, output / artifact.name)
             if case == "28a" and "28b" in selected:
                 snapshot = workspace / "assignment-progress.md"
                 if code or not snapshot.is_file():
                     print("28b: missing actual export from 28a", flush=True)
                     return code or 1
                 shutil.copy2(snapshot, output / "28-export.md")
-                return run_case("28b", prompts["28b"], workspace, output)
+                return run_case("28b", prompts["28b"], workspace, output, options.user_installed)
             return code
 
         with ThreadPoolExecutor(max_workers=options.workers) as pool:

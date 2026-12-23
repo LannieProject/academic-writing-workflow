@@ -1,5 +1,45 @@
 # Validation report
 
+
+
+## Fourth UAT — December 22, 2026
+
+- Static validation passed package metadata, 46 local links, 15 reachable resources, Python/JSON parsing and bilingual Mermaid topology.
+- Four native paragraph cases covered Introduction, body, the final paragraph of a section and Conclusion. Outputs contained the three allowed planning fields and complete sentence examples with translations. The restricted Conclusion omitted the assembled paragraph. Targeted negative checks found no placeholders, vocabulary or expression lists, in-progress assessment, source IDs as recommendations or progress recap. The repeated-source body case used one five-column table directly below the evidence sentence, a clickable original DOI URL and a truthful shortage note.
+- The full-manuscript review matched the existing source, flagged the unresolved locator, formatted a provisional MLA bibliography and paused for Option A or B. Option A provided the requested suggestion and offered presentation. Native presentation probes generated slides and stopped for approval, produced a five-pair inherited Simple English cheat sheet on consent, and closed on refusal.
+- The first Word artifact opened in the document parser and rendered two pages with page fields, but preserved the uncorrected input bibliography punctuation. The delivery rules now explicitly carry the reconciled citation style and unresolved checks forward from review.
+- Retesting confirmed that the editable two-page Word artifact corrected the MLA 9 reference, removed the repeated sentence, retained Arial 11 and double spacing, displayed automatic page numbers, and carried the unresolved page locator in both a native Word comment and the delivery note. Both rendered pages were inspected.
+- Live retrieval returned three publication-linked candidates in one five-column table directly below the evidence-bearing sentence. The next sentence, which states scope, had no table. This tests one research topic and depends on host source access.
+- Twelve native runs, including two retests, are stored under the ignored `tests/.runtime-evidence/uat4/` directory. The complete historical regression suite was outside this focused run.
+
+## Workflow simplification — December 19, 2026
+
+The local package passes frontmatter, 45 local links, and reachability for 15 runtime resources. Python runners and JSON cases parse. The English and Chinese Mermaid blocks have matching decision shapes and topology. Runtime Markdown decreased from 54,704 to 26,429 bytes compared with the published beta (51.7%). This is a file-size measure. Hosted inference token savings depend on the turn, model, loaded resources and research.
+
+### Native focused checks
+
+- Fixed-topic planning started with three distinct thesis directions and one recommendation.
+- Conclusion retest explicitly set Chinese conversation and English submission. It produced two sentence blocks with complete counterparts, one sample paragraph, and reused an earlier source ID without repeating the full reference. The second sentence stated the scope and needed no citation. Recommendation and sample use stayed separate from actual use. Only one scoped source was available in the offline fixture.
+- The restricted-course Introduction produced separate English sentence examples with complete translations and a transition outline. It withheld the full paragraph.
+- The Academic English probe produced one translated script and waited for approval. An ambiguous Q&A continuation preserved the consent gate. Declining presentation completed the workflow.
+- The first live Introduction run used native web search and found three relevant publications with APA 7 references. The candidate output split new source details across a short table and a bibliography. The subsequent rule requires every new candidate to use the nine-column table with the full entry in its own row. The Frontiers publisher record also exposed an incorrect first name in a historical fixture, which was corrected to Tino Endres. [Publisher record](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.01054/full)
+
+### Continuous and retest outcomes
+
+- **33 completed native turns** across eight resumed writing turns, two seven-turn presentation branches and eleven focused runs including retests. Logs are stored locally in the ignored `tests/.runtime-evidence/workflow-simplification/` folder.
+- The writing dialogue extracted the brief, offered four topics and three thesis options, waited for structure approval, and gave two sentence blocks for Introduction. “下一段” advanced directly. The next paragraph reused G1 with the relevant findings and citations. The final-draft review extracted the actual citation, restored the missing formatted APA 7 entry and excluded prior candidate G2. The user declined presentation and the assignment closed.
+- Both presentation dialogues revised and approved slides before the language selection. They generated one bilingual Simple English script, asked about Q&A on script approval and respected both answers. The opt-in branch produced eight pairs and initially repeated their memory prompts in a recap. The compact retest produced five bilingual pairs with one prompt each and no second table.
+- The final live retry used one nine-column table with three sources, correct Endres author metadata and full APA 7 references. The stated count of 55 words including citations matched a whitespace split. A supplemental count excluding citations was off by one, so the instruction now calls for one actual count under the assignment convention, or the documented default when unspecified. This narrow wording change was statically validated.
+- Scope limits: only one live literature topic was exercised. Full text was available for one of the final candidates, while the other two were assessed using abstracts and bibliographic records. The historical 29-case regression and live Office/PDF parsing were outside this targeted run.
+
+```sh
+python3 tests/validate.py
+python3 tests/run-runtime.py /tmp/academicflow-simplified-focused
+python3 tests/run-v21-dialogues.py /tmp/academicflow-simplified-dialogues
+```
+
+The archived validation below applies to the versions and scopes recorded there.
+
 ## Second UAT — December 15, 2026
 
 ### Static validation

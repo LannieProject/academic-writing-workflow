@@ -12,6 +12,7 @@
 | Grade weight | | |
 | Submission format | | |
 | Submission method | | |
+| Conversation language | | |
 | Submission language | | |
 | Citation style and edition/system | | |
 | Required source count and types | | |
@@ -23,8 +24,8 @@
 | AI usage and disclosure policy | | |
 | Deliverables | | |
 
-| Rubric criterion | Weight | Instructor's expectation | High-quality performance | Common deductions | Strategy and review checkpoint |
-|---|---|---|---|---|---|
+| Rubric criterion | Weight | Expectation | How to meet it |
+|---|---|---|---|
 
 - [ ] Required deliverable and its format
 - Conflicts or missing essentials
@@ -32,15 +33,17 @@
 
 ## Topic and thesis options
 
-| Topic ID and title | Research question | Why recommended | Analytical angle | Theory | Literature and verification basis | Difficulty | Rubric alignment | Risk |
-|---|---|---|---|---|---|---|---|---|
+| Topic ID and title | Why recommended | Literature availability | Analytical angle |
+|---|---|---|---|
 
-| Thesis option | Question | Potential thesis | Supporting arguments | Debate | Lens and theory | Counterarguments | Scope and limitations | Rubric fit and recommendation |
-|---|---|---|---|---|---|---|---|---|
+| Thesis option | Potential thesis | Main claim | Debate | Analysis angle and optional theory |
+|---|---|---|---|---|
 
-## Blueprint
+Mark one recommendation at each stage and wait for the user's choice.
 
-| Section ID and heading | Target words | Objective and questions | Content and main writing points | Arguments | Evidence needed | Rubric alignment | Thesis connection |
-|---|---:|---|---|---|---|---|---|
+## Writing structure
 
-Record counted total, exclusions, and user approval.
+| Section ID and heading | Suggested words | Main content | Paragraph sequence and connections | Rubric criteria |
+|---|---:|---|---|---|
+
+Record counted total, exclusions and user approval.

@@ -1,5 +1,7 @@
 # Second UAT worked examples
 
+> Historical V2.1 beta example. The current workflow is illustrated in [workflow examples](workflows.md).
+
 These examples cover a single evidence-bearing sentence and a single speech point. The slide and student inputs are synthetic. The cited publications are real.
 
 ## Section 2 — Main analysis

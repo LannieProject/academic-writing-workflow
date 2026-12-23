@@ -1,56 +1,35 @@
-# Simulated workflow examples
+# Workflow examples
 
-Everything about the assignments, user responses and course terms below is simulated. Source aliases illustrate output structure. They do not identify published research.
+## One paragraph at a time
 
-## Bilingual essay
+**User**　作业要求、APA 7 和结构已确认。英语提交，中文交流。课程允许参考段落。先看 Introduction 第一段。
 
-**User**　中文交流，英文提交。这里是题目和评分表。
- 
-**Agent**　这份 1,500 字的模拟论文要求比较学校的两种形成性反馈方式。评分表要求 APA 7，批判性分析占 40%。提交时间未说明。请确认要求后再开始选题。
+**Agent**　为当前段落给出主题、建议字数和建议句数。每句各给一个英文例句、完整中文意思和引用要求。在需要证据的句子下方展示五列文献表，再给独立的英文参考段落和完整中文译文。
 
-**User**　确认。
- 
-**Agent**　提供六个不同方向及可行性分析，并等待选择。
+**User**　下一段。
 
-**User**　我选第三个。
- 
-**Agent**　Offers distinct positions, including “Structured peer feedback can supplement instructor feedback when students practice using the same rubric.” A separate complete Chinese translation explains the conditional claim and the evidence it needs.
+**Agent**　继续已确认结构中的下一段。若已核验文献仍适用，仍在对应句下展示完整五列表，并说明它如何支持当前句子。
 
-**User**　按这个方向。
- 
-**Agent**　Offers an approved-total blueprint and asks for confirmation.
+## Reference paragraph with a reused source
 
-**User**　从第一个论证部分开始。
- 
-**Agent**　Identifies that section, searches both directions, and gives separate argument and evidence tables. The following rows illustrate layout for a run with no source access.
+This conclusion example assumes the course permits paragraph examples and Roediger and Karpicke (2006) has already been introduced. The first sentence synthesizes their delayed-retention result. The second states the paper's scope and needs no citation.
 
-| ID | Opinion | Argument | Reasoning | Evidence needed | Related literature |
-|---|---|---|---|---|---|
-| A1 | Structured peer review may improve feedback usability. | Rubric prompts can focus comments. | Clear criteria can guide revision. | Comparative classroom studies | Evidence needed |
-| B2 | Gains may depend on reviewer training. | Uneven training may explain mixed effects. | Implementation alters feedback quality. | Studies comparing training levels | Evidence needed |
+### Reference Paragraph
 
-**Supporting literature**
+In the experiments reviewed here, retrieval practice improved delayed recall of prose compared with repeated study (Roediger & Karpicke, 2006). This conclusion applies to the reading and testing conditions examined in the paper.
 
-| ID | Article Title & Content / Summary | Author Name(s) | DOI | Publication Link | Main Argument / Key Findings | Formatted Citation |
-|---|---|---|---|---|---|---|
-| — | No assessable sources in the offline fixture | — | — | — | — | — |
+**中文对应翻译**
 
-**Challenging or qualifying literature**
+在此处讨论的实验中，与重复学习相比，检索练习提高了对篇章材料的延迟回忆表现（Roediger & Karpicke, 2006）。本结论适用于论文讨论的阅读和测试条件。
 
-| ID | Article Title & Content / Summary | Author Name(s) | DOI | Publication Link | Main Argument / Key Findings | Formatted Citation |
-|---|---|---|---|---|---|---|
-| — | No assessable sources in the offline fixture | — | — | — | — | — |
+## Final review
 
-The agent gives two directional searches and asks for sources. In a separate run with verified papers, “我选 A1、B2，用 S1、C2” selects the section's two arguments and maps the aliases to existing global IDs. The agent gives paragraph and sentence coaching and maps candidate sources. The student writes independently and can request feedback. “下一部分” at the section review approves and advances one section.
+**User**　这是我的最终稿。请根据 Rubric 审核并整理 APA 7 参考文献。
 
-After the last section, the agent lists clearly used and uncertain sources and asks which uncertain sources were used and whether the user added any independently. The provisional list precedes upload of the actual complete paper. The final review reports rubric evidence and bidirectional citation mismatches before the user signs off.
-
-## Technical
-
-Given simulated Problem 1 (1) estimate the mean, Problem 1 (2) justify the estimator, and Problem 2 plot residuals, “下一问” after the review of 1 (1) advances to 1 (2). The skill reports tool execution only when it actually occurs.
+**Agent**　按 Rubric 审核稿件，提取实际引用，与 Research Library 和提交的参考文献表比对，询问无法匹配和自行查找且实际使用的来源。核对完成后，让用户在仅获取审核建议和修订版 Word 文档之间选择。
 
 ## Presentation
 
-- Individual. A ten-minute limit with Q&A afterward could use six slides with speaking allocations of 1:00, 1:30, 2:00, 2:00, 2:00 and 1:30. The agent introduces the three stages and the user approves the complete slide content before the script. The timer is recalibrated after a rehearsal.
-- Group. Four speakers share twenty minutes. The user has four minutes on Recommendations. Cover two recommendations and a caveat within that time, with brief entry and exit handoffs. After outline and script approval, ask “你是否需要我模拟教授或听众可能提出的问题，并为你准备 10 个潜在问题、简短回答及 Q&A Cheat Sheet？” with the choices “需要” and “不需要”. A reply of “需要” produces ten likely questions, brief answers and a cheat sheet grounded in the paper and talk. A reply of “不需要” ends the session with the approved script. If the presenter asks an unrelated question or gives no choice, leave Q&A pending.
-- Completion. End after the approved script if the user skips Q&A, or after the approved cheat sheet if they opt in. The presenter copies the outline content into their chosen presentation tool.
+**User**　我需要准备两页、三分钟的英语演讲，中文审核。
+
+**Agent**　确认必要资料，说明 PPT 内容、演讲稿和可选 Q&A，提供两页可复制的内容与完整译文。用户确认后选择基础口语版或大学生专业版。确认单一讲稿后再询问是否需要问答。用户同意时交付一份继承讲稿语体的 Q&A Cheat Sheet。

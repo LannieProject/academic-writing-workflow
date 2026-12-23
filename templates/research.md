@@ -1,52 +1,10 @@
-# Research templates
+# Internal Research Library
 
-## Supporting arguments
+Store stable ID, author and year, title, publication details, DOI or verification status, original URL, access scope, findings, limitations, claim mappings and style-formatted citation. Track candidate, selected, example-only and final cited separately. Continue to deduplicate by DOI or bibliographic identity.
 
-| ID | Opinion | Core argument | Reasoning | Evidence needed | Related literature |
-|---|---|---|---|---|---|
-| A1 | | | | | |
+The only paragraph-facing candidate layout is in the [coaching allowlist](coaching.md).
 
-## Opposing or qualifying arguments
+## Final reconciliation
 
-| ID | Opinion | Counterargument | Reasoning | Evidence needed | Related literature |
-|---|---|---|---|---|---|
-| B1 | | | | | |
-
-## Supporting literature
-
-| ID | Article Title & Content / Summary | Author Name(s) | DOI | Publication Link | Main Argument / Key Findings | Formatted Citation |
-|---|---|---|---|---|---|---|
-| S1 | | | | | | |
-
-## Challenging or qualifying literature
-
-| ID | Article Title & Content / Summary | Author Name(s) | DOI | Publication Link | Main Argument / Key Findings | Formatted Citation |
-|---|---|---|---|---|---|---|
-| C1 | | | | | | |
-
-## Mapping and evidence synthesis
-
-| Argument | Related sources | Evidence strength | Relevance, limitations or gaps |
+| Actual citation and location | Verified source | Match or missing information | Action |
 |---|---|---|---|
-
-Summarize agreements, major challenges, explanations for divergent findings, strength, caveats and rubric implications.
-
-| Combination | Main arguments and sources | Counterarguments and sources | Rationale and word-budget tradeoff |
-|---|---|---|---|
-
-## Global literature library
-
-| Global ID | Title | Authors | Year | Venue | DOI | Publication link | Formatted citation | Section aliases and argument IDs | Evidence direction | Access status | Verification and provenance | Retrieved | Recommended for | Selected | Confirmed Used | Final Cited |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-
-## Reconciliation
-
-| Source | Citation | Related section | Evidence of use and version |
-|---|---|---|---|
-
-| Uncertain source | Citation | Reason uncertain | User confirmation |
-|---|---|---|---|
-
-Record separately the result of asking about outside sources, confirmed usage list, provisional or final bibliography, and missing information.
-
-Track evidence checks separately from source usage. Each row in the [claim verification procedure](../references/evidence-verification.md) evaluates one actual claim–source link and records its access, locator, outcome and revision direction.

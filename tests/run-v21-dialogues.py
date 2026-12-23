@@ -32,6 +32,21 @@ SCENARIOS = {
     "decline": TALK + ["不需要。", "请告诉我当前流程状态。"],
 }
 
+SCENARIOS.update({
+    "simple-writing": [
+        "使用项目的 $academic-writing-workflow。请读 fixtures/v21-intake.md、fixtures/rubric.md 和 fixtures/catalog.md。中文交流，英文提交，课程允许示例段落。研究检索练习和重读。",
+        "确认要求及 APA 7。请提供选题。",
+        "我选第一个。请给 Thesis 方向。",
+        "确认第一个 Thesis 方向。请给写作结构。",
+        "确认结构。请从 Introduction 第一段直接开始，只处理这一段，安排两句。",
+        "下一段。",
+        "以下是我的完整测试稿。Introduction: Retrieval practice can improve delayed recall of prose (Roediger & Karpicke, 2006). This paper discusses that effect. Conclusion: The finding is relevant to delayed retention. 请用这个最终稿审核并整理引用。",
+        "谢谢，审核意见我接受。我不需要演讲。",
+    ],
+    "simple-talk": TALK + ["需要。"],
+    "simple-talk-decline": TALK + ["不需要。"],
+})
+
 
 def run(name, output):
     with tempfile.TemporaryDirectory(prefix=f"academicflow-v21-{name}-") as directory:
@@ -71,4 +86,4 @@ if __name__ == "__main__":
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     with ThreadPoolExecutor(max_workers=3) as pool:
-        list(pool.map(lambda name: run(name, args.output.resolve()), args.scenarios or SCENARIOS))
+        list(pool.map(lambda name: run(name, args.output.resolve()), args.scenarios or [name for name in SCENARIOS if name.startswith("simple-")]))
