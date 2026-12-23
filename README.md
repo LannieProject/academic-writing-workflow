@@ -60,7 +60,19 @@ The package follows the [Agent Skills specification](https://agentskills.io/spec
 
 **One-prompt installation**
 
-> Download AcademicFlow AI from the v2.1.0 GitHub tag in LannieProject/academic-writing-workflow and install it into my chosen Codex project. Check this host’s official Agent Skills installation instructions. In Codex, install SKILL.md, references/ and templates/ together under ~/.agents/skills/academic-writing-workflow/ or the target project’s .agents/skills/academic-writing-workflow/. Preserve the folder name and relative paths. Ask before replacing an existing installation or editing configuration. Verify skill discovery in a new session and show how to invoke it. If installation is blocked, report the blocker and give the host’s manual steps.
+```text
+Please install the AcademicFlow AI academic writing skill.
+
+GitHub repository: https://github.com/LannieProject/academic-writing-workflow
+
+1. Identify the current AI agent and platform. Determine whether it supports native skills and which installation method and directory it uses.
+2. Download the latest stable GitHub Release. Skip drafts and prereleases. Record the installed version and its source link.
+3. Read README.md and SKILL.md from that release. Use the platform's supported installation method. Keep SKILL.md, references/ and templates/ complete and preserve their relative paths. If an installation already exists, tell me and wait for confirmation before replacing it.
+4. Verify that the platform can discover and invoke the skill. If you can start a fresh session, run a short test with a fictional assignment. If I need to open the session myself, give me a copy-ready test prompt and mark verification as pending.
+5. Report the installed version, location, actual verification result and how to invoke AcademicFlow AI in a new session.
+
+If native skill installation is unavailable, explain the platform's limitation and give a practical alternative. For example, if the platform supports file uploads, add SKILL.md, references/ and templates/ to the project or session and ask the agent to read the relevant rules as needed. Explain where the alternative works and whether a new session requires uploading the files again.
+```
 
 ### Usage Examples
 
@@ -136,7 +148,19 @@ AcademicFlow AI 提供结构化写作指导、学术研究证据及个性化演�
 
 **一键安装提示词**
 
-> 请从 GitHub 仓库 LannieProject/academic-writing-workflow 的 v2.1.0 标签下载 AcademicFlow AI，并安装到我指定的 Codex 项目。先核对当前平台的 Agent Skills 官方安装规则。若是 Codex，将 SKILL.md、references/ 和 templates/ 一起安装到 ~/.agents/skills/academic-writing-workflow/ 或目标项目的 .agents/skills/academic-writing-workflow/，保留目录名和相对路径。覆盖现有安装或修改配置前先征求同意。在新会话验证是否识别并说明启动方式。如受限，请报告具体障碍并给出平台官方手动安装步骤。
+```text
+请帮我安装 AcademicFlow AI 学术写作 Skill。
+
+GitHub 仓库：https://github.com/LannieProject/academic-writing-workflow
+
+1. 识别当前 AI Agent 的平台和运行环境，确认它是否支持原生 Skills，以及支持的安装方式和目录。
+2. 从 GitHub Releases 下载最新正式发布版本，跳过草稿和预发布版本。记录实际安装的版本号和来源链接。
+3. 阅读该版本的 README.md 和 SKILL.md，按照当前平台支持的方式安装。保留 SKILL.md、references/ 和 templates/ 的完整内容及相对路径。若检测到已有安装，请先告知并等待我确认是否替换。
+4. 安装后验证平台能否识别并调用 Skill。若可以自行开启新会话，请用一段虚构的作业要求做简单测试。若必须由我开启新会话，请给我一条可以直接复制的验证指令，并注明验证仍待完成。
+5. 告诉我安装的版本、安装位置、实际验证结果，以及如何在新会话调用 AcademicFlow AI。
+
+如果当前平台不支持原生 Skill，请说明具体限制，并提供该平台可行的替代方式。例如，在支持上传文件的项目或会话中上传 SKILL.md、references/ 和 templates/，让 Agent 按需读取相关规则。请说明这种方式的适用范围，以及新会话是否需要重新上传文件。
+```
 
 ### 使用示例
 
